@@ -67,7 +67,7 @@ See the [paper](#citation) for full Tables 1&ndash;12 and Figures 1&ndash;12.
 ### Option A &mdash; One-command reproduction with Docker
 
 ```bash
-git clone [GITHUB_LINK_PLACEHOLDER]
+git clone https://github.com/as11-ali-alhadar/FedDualEmo.git
 cd FedDualEmo
 docker build -t feddualemo .
 docker run --gpus all -v $(pwd):/workspace feddualemo \
@@ -79,7 +79,7 @@ This reproduces the headline FI-8 result (71.8% at ε = 1.0). Default config run
 ### Option B &mdash; Local Python environment
 
 ```bash
-git clone [GITHUB_LINK_PLACEHOLDER]
+git clone https://github.com/as11-ali-alhadar/FedDualEmo.git
 cd FedDualEmo
 python -m venv .venv && source .venv/bin/activate
 pip install -r requirements.txt
@@ -290,7 +290,7 @@ If you use FedDualEmo in your research, please cite:
     journal = {[Venue pending]},
     year    = {2026},
     doi     = {[DOI pending]},
-    url     = {[GITHUB_LINK_PLACEHOLDER]}
+    url     = {https://github.com/as11-ali-alhadar/FedDualEmo}
 }
 ```
 
