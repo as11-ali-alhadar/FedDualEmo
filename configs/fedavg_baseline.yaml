@@ -1,0 +1,28 @@
+# configs/fedavg_baseline.yaml
+defaults:
+  - default
+
+name: fedavg
+
+model:
+  num_classes: 8
+  embedding_dim: 256
+
+loss:
+  lambda_cls: 1.0
+  lambda_prox: 1.0
+  lambda_trip: 0.5
+  proxy_temperature: 0.1
+  triplet_margin: 0.3
+
+training:
+  num_clients: 10
+  num_rounds: 50
+  local_epochs: 5
+  batch_size: 32
+  lr: 3.2e-4
+  weight_decay: 5.0e-5
+  partition: dirichlet
+  dirichlet_alpha: 0.3
+
+log_dir: logs/fedavg
